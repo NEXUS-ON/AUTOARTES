@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="es-VE">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10100f">
+  <meta name="description" content="Auto Artes. Papel ahumado, accesorios, iluminación y sonido automotriz.">
+  <title>Auto Artes | Estética automotriz</title>
+  <link rel="icon" href="assets/auto-artes.svg">
+  <script src="theme.js"></script>
+  <link rel="stylesheet" href="site.css">
+  <link rel="stylesheet" href="theme.css">
+  <script type="module" src="site.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Saltar al contenido</a>
+  <header class="masthead">
+    <div class="wrap head">
+      <a class="lockup" href="#inicio" aria-label="Auto Artes, inicio"><img class="company-logo" src="assets/auto-artes.svg" alt="Auto Artes. Accesorios, iluminación y sonido" width="1166" height="550"></a>
+      <nav aria-label="Principal"><a href="#inicio" aria-current="location">Inicio</a><a href="#catalogo">Catálogo</a><a href="#trabajos">Trabajos</a></nav>
+      <div class="head-tools">
+        <fieldset class="theme-switch" data-theme-switch hidden>
+          <legend>Tema del sitio</legend>
+          <label class="theme-option"><input type="radio" name="apariencia" value="light"><span>Claro</span></label>
+          <label class="theme-option"><input type="radio" name="apariencia" value="dark" checked><span>Oscuro</span></label>
+        </fieldset>
+        <a href="panel.html" id="equipo" class="button button-outline staff" aria-label="Portal administrativo"><span class="lock-icon" aria-hidden="true"></span><span class="staff-full">Administración</span><span class="staff-short">Admin.</span><span class="arrow-ne" aria-hidden="true"></span></a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="inicio" aria-label="Especialidades Auto Artes">
+      <img class="hero-image" id="hero-image" src="assets/hero.webp" alt="" fetchpriority="high">
+      <div class="hero-shade"></div>
+      <div class="wrap hero-content">
+        <div id="hero-copy" aria-live="polite">
+
+          <h1 id="hero-title">PAPEL<br><em>AHUMADO</em></h1>
+
+          <div class="hero-actions"><a class="button button-gold" id="hero-link" href="#catalogo" data-filter="peliculas">Explorar catálogo <span class="arrow-ne" aria-hidden="true"></span></a><a class="button button-quiet" href="#trabajos">Ver trabajos <span aria-hidden="true">↓</span></a></div>
+        </div>
+        <div class="hero-controls" aria-label="Controles de la galería">
+          <span id="slide-count" class="slide-count">01 <small>/ 04</small></span><span class="slider-line" aria-hidden="true"></span>
+          <button type="button" class="round" id="slide-prev" aria-label="Anterior">←</button><button type="button" class="round" id="slide-next" aria-label="Siguiente">→</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap collection" id="catalogo">
+      <div class="section-top">
+        <div><h2>CATÁLOGO</h2></div>
+        <a class="text-link" href="#productos" id="all-products">Ver productos <span class="arrow-ne" aria-hidden="true"></span></a>
+      </div>
+      <div class="category-grid" id="categories">
+        <button class="category" type="button" data-category="peliculas"><img src="assets/peliculas.webp" alt="" loading="lazy"><span class="category-name">Papel ahumado</span><span class="category-arrow" aria-hidden="true"><span class="arrow-ne"></span></span></button>
+        <button class="category" type="button" data-category="accesorios"><img src="assets/accesorios.webp" alt="" loading="lazy"><span class="category-name">Accesorios</span><span class="category-arrow" aria-hidden="true"><span class="arrow-ne"></span></span></button>
+        <button class="category" type="button" data-category="iluminacion"><img src="assets/iluminacion.webp" alt="" loading="lazy"><span class="category-name">Iluminación</span><span class="category-arrow" aria-hidden="true"><span class="arrow-ne"></span></span></button>
+        <button class="category" type="button" data-category="sonido"><img src="assets/sonido.webp" alt="" loading="lazy"><span class="category-name">Sonido</span><span class="category-arrow" aria-hidden="true"><span class="arrow-ne"></span></span></button>
+      </div>
+      <div class="products" id="productos">
+        <div class="product-controls">
+          <label class="search"><span class="search-icon" aria-hidden="true"></span><input id="catalog-search" type="search" placeholder="Buscar por producto o SKU" aria-label="Buscar por producto o SKU"></label>
+          <div class="filter-list" id="filters" aria-label="Filtrar por categoría"></div>
+        </div>
+        <p id="catalog-rate" class="muted catalog-rate"></p>
+        <div id="product-list" class="product-list" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="work-section" id="trabajos" aria-labelledby="gallery-heading">
+      <div class="wrap">
+        <div class="section-top">
+          <div><h2 id="gallery-heading">TRABAJOS</h2></div>
+          <p class="section-desc">Imágenes ilustrativas</p>
+        </div>
+        <div class="work-gallery" id="work-gallery">
+          <figure class="work-stage">
+            <div class="work-images" id="work-images">
+              <img src="assets/trabajo-papel.webp" data-work-photo class="is-current" alt="Aplicación de película oscura en una ventana lateral" loading="lazy" decoding="async">
+              <img src="assets/trabajo-accesorios.webp" data-work-photo aria-hidden="true" alt="Alfombra termoformada instalada en el interior de un vehículo" loading="lazy" decoding="async">
+              <img src="assets/trabajo-iluminacion.webp" data-work-photo aria-hidden="true" alt="Faro LED iluminado en un taller" loading="lazy" decoding="async">
+              <img src="assets/trabajo-sonido.webp" data-work-photo aria-hidden="true" alt="Parlantes instalados en la maletera de un vehículo" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="work-caption">
+              <div aria-live="polite">
+                <h3 id="work-title">Papel ahumado</h3>
+
+              </div>
+              <div class="work-arrows">
+                <button type="button" class="round" data-work-prev aria-label="Trabajo anterior">←</button>
+                <button type="button" class="round" data-work-next aria-label="Trabajo siguiente">→</button>
+              </div>
+            </figcaption>
+          </figure>
+          <div class="work-choices" role="group" aria-label="Elegir tipo de trabajo">
+            <button type="button" data-work aria-controls="work-images" aria-pressed="true"><img src="assets/trabajo-papel.webp" alt="" loading="lazy"><span>Papel ahumado</span></button>
+            <button type="button" data-work aria-controls="work-images" aria-pressed="false"><img src="assets/trabajo-accesorios.webp" alt="" loading="lazy"><span>Accesorios</span></button>
+            <button type="button" data-work aria-controls="work-images" aria-pressed="false"><img src="assets/trabajo-iluminacion.webp" alt="" loading="lazy"><span>Iluminación</span></button>
+            <button type="button" data-work aria-controls="work-images" aria-pressed="false"><img src="assets/trabajo-sonido.webp" alt="" loading="lazy"><span>Sonido</span></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+
+  </main>
+
+  <footer>
+    <div class="wrap foot">
+      <a class="lockup" href="#inicio" aria-label="Auto Artes, inicio"><img class="company-logo" src="assets/auto-artes.svg" alt="Auto Artes. Accesorios, iluminación y sonido" width="1166" height="550"></a>
+      <div class="foot-middle">
+        <div class="contact"><span>Atención Auto Artes</span><a href="tel:+584241638493">0424 163 8493</a></div>
+        <p class="company-rif">RIF J508126700</p><nav aria-label="Documentos legales"><button type="button" data-legal="terminos">Términos y condiciones</button><button type="button" data-legal="privacidad">Privacidad</button><button type="button" data-legal="seguridad">Política de seguridad</button></nav>
+      </div>
+      <div class="product-signature"><p>Un producto de</p><img src="assets/nexus-hub.webp" alt="Nexus Hub · Digital Infrastructure Solutions" width="147" height="82" loading="lazy"><p class="nexus-contact">Para creación de portales, consultar a Nexus Hub<br><strong>WhatsApp 0412 820 1275</strong></p></div>
+    </div>
+    <figure class="wrap footer-verse" id="colosenses-3-23">
+      <blockquote>“Y todo lo que hagáis, hacedlo de corazón, como para el Señor y no para los hombres”</blockquote>
+      <figcaption>Colosenses 3:23</figcaption>
+    </figure>
+  </footer>
+
+  <dialog id="dialog" aria-labelledby="dialog-title">
+    <div class="dialog-shell">
+      <div class="dialog-header"><h2 id="dialog-title"></h2><form method="dialog"><button class="round" aria-label="Cerrar">×</button></form></div>
+      <div id="dialog-body"></div>
+    </div>
+  </dialog>
+  <div id="toast" class="toast" role="status" hidden></div>
+</body>
+</html>

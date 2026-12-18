@@ -1,0 +1,18 @@
+{
+  "categories": {
+    "peliculas": "Papel ahumado",
+    "accesorios": "Accesorios",
+    "iluminacion": "Iluminación",
+    "sonido": "Sonido"
+  },
+  "products": [
+    {"sku":"AH-CER-035","category":"peliculas","name":"Película cerámica 35%","cents":12000,"unit":"instalación de referencia","description":"Muestra de película para personalizar el tono del cristal. El porcentaje indica la transmisión de luz visible de referencia. Se confirma la compatibilidad con el vehículo antes de cotizar."},
+    {"sku":"AH-CAR-020","category":"peliculas","name":"Película carbono 20%","cents":8500,"unit":"instalación de referencia","description":"Acabado oscuro de la línea carbono. Confirma la visibilidad y las restricciones aplicables a cada cristal antes de instalar."},
+    {"sku":"AC-TAP-004","category":"accesorios","name":"Alfombras termoformadas","cents":6500,"unit":"juego de cuatro piezas","description":"Juego de muestra con textura antideslizante. El ajuste y los anclajes dependen del modelo del vehículo."},
+    {"sku":"AC-SOP-001","category":"accesorios","name":"Soporte magnético","cents":2200,"unit":"por unidad","description":"Soporte de muestra para teléfonos. Se confirma la superficie de montaje antes de la instalación."},
+    {"sku":"IL-LED-H07","category":"iluminacion","name":"Kit LED H7","cents":5800,"unit":"por par","description":"Conjunto LED de dos unidades. La instalación requiere verificar conexión, óptica y compatibilidad con el vehículo."},
+    {"sku":"IL-AMB-006","category":"iluminacion","name":"Luz ambiental interior","cents":4600,"unit":"por kit","description":"Juego de iluminación para detalles del interior. La cotización final depende del número de zonas y del montaje."},
+    {"sku":"SO-SUB-010","category":"sonido","name":"Subwoofer de 10 pulgadas","cents":13500,"unit":"por unidad","description":"Subwoofer de muestra para sistemas de sonido automotriz. Se revisan dimensiones, amplificación y conexión."},
+    {"sku":"SO-CMP-065","category":"sonido","name":"Componentes de 6,5 pulgadas","cents":9200,"unit":"por par","description":"Juego de componentes de audio de muestra. Confirma el espacio disponible, la potencia y la referencia de montaje."}
+  ]
+}

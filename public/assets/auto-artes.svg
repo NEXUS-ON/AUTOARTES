@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1166" height="550" viewBox="221 544 1166 550" role="img" aria-labelledby="identidad">
+<title id="identidad">Auto Artes. Accesorios, iluminación y sonido</title>
+<defs>
+ <linearGradient id="oro" x1="5%" y1="95%" x2="95%" y2="5%">
+  <stop stop-color="#ebc784"/><stop offset=".18" stop-color="#dfb05a"/><stop offset=".46" stop-color="#c88a12"/><stop offset=".62" stop-color="#e8b966"/><stop offset=".84" stop-color="#f6ddb6"/><stop offset="1" stop-color="#f6e5ca"/>
+ </linearGradient>
+ <linearGradient id="metal" x1="0%" y1="100%" x2="100%" y2="0%">
+  <stop stop-color="#f9deaf"/><stop offset=".2" stop-color="#e7bc73"/><stop offset=".55" stop-color="#c58917"/><stop offset=".78" stop-color="#edc485"/><stop offset="1" stop-color="#f9e9d0"/>
+ </linearGradient>
+ <linearGradient id="carrocería" gradientUnits="userSpaceOnUse" x1="975" y1="1071" x2="1325" y2="680">
+  <stop stop-color="#f0cf9a"/><stop offset=".38" stop-color="#c48b20"/><stop offset=".63" stop-color="#d9a74f"/><stop offset=".88" stop-color="#fae6c6"/><stop offset="1" stop-color="#eac589"/>
+ </linearGradient>
+ <linearGradient id="leyenda" x1="0" y1="0" x2="0" y2="1">
+  <stop stop-color="#d3a133"/><stop offset=".38" stop-color="#ba840d"/><stop offset=".68" stop-color="#f3c839"/><stop offset="1" stop-color="#cb9317"/>
+ </linearGradient>
+ <path id="a" fill="url(#oro)" fill-rule="evenodd" d="M245 729.6 299.8 572.4H391L445.6 729.6H373.6L362.1 687.2H328.5L317 729.6ZM335.6 665.6H355.3L345.3 618.6Z"/>
+ <path id="t" fill="url(#metal)" d="M638.4 572.4H791.7V593H751.2V729.6H678.8V593H638.4Z"/>
+</defs>
+<rect x="221" y="544" width="1166" height="550" fill="#000"/>
+<use href="#a"/>
+<path fill="url(#oro)" d="M456.5 572.4H528.9V703.8Q528.9 708.8 540.7 708.8Q552.7 708.8 552.7 703.4V572.4H625.3V703C625.3 740.4 456.5 740.1 456.5 703Z"/>
+<use href="#t"/>
+<path fill="url(#metal)" fill-rule="evenodd" d="M804.7 599.4C804.7 561.2 969.7 561.6 969.7 599.4V702.6C969.7 740.5 804.7 740.5 804.7 702.6ZM875 597.7V704C875 710.9 899.3 710.9 899.3 704V597.7C899.3 590.9 875 590.9 875 597.7Z"/>
+<use href="#a" transform="translate(44.6 168.4) scale(.818 1)"/>
+<path fill="url(#metal)" fill-rule="evenodd" d="M387.7 740.6H459.1C520 740.6 555.5 750.8 555.5 770.3V786.8Q555.5 805.5 510.9 811.6Q555.3 819.1 555.3 836.5V868.6C555.3 887.9 562.6 895.1 569.3 898H497.9C489.6 893.9 486.6 883.3 486.6 868.6V837.1Q486.6 824.6 457.7 824.4V898H387.7ZM457.8 761.1V804C480.1 804 486.5 799.5 486.5 790V773Q486.5 761.1 457.8 761.1Z" transform="translate(103.2 0) scale(.816 1)"/>
+<use href="#t" transform="translate(48.4 168.4) scale(.819 1)"/>
+<path fill="url(#metal)" d="M706 740.6H823.7V761.4H778.3V804.1H818.4V824.7H778.3V877H824.8V898H706Z"/>
+<path fill="url(#metal)" d="M964.4 794.3H910.6V766.5C910.6 758.2 891.4 758.2 891.4 766.5V778.3C891.4 793.4 967.4 824.3 969.2 846.2V871.3C969.2 908.3 834.1 908.3 834.1 871.3V834.9H889V872Q889 880.7 910.8 874.7V851.6C910.8 837.2 835.1 808.3 835.1 786.1V765.4C835.1 730 964.4 730 964.4 765.4Z"/>
+<g fill="url(#carrocería)">
+ <path d="M995.4 634.8Q1044 623.7 1139.8 632.4C1214 639.4 1223.2 651.7 1261.8 731.6C1297 743.1 1311.5 753.4 1318 775.8L1315.4 786.2C1331.1 796.7 1341.4 810.7 1341.4 823.9L1348.3 935.5C1348.3 963.6 1347.2 971.3 1327.2 971.3L800.1 957.5V955L870 952.4L1309 953.6C1322.1 953 1327.1 947.4 1328.3 930.9L1329.6 834Q1330.3 815.4 1298 789C1291.3 784.6 1301.6 777.3 1297.6 772.6C1287 754.8 1277.6 754.3 1255.5 750C1246.3 746.9 1230.9 683.6 1200 661.7C1173.5 642.8 1103.6 638 995.4 634.8Z"/>
+ <path d="M1004 653.5C1046 644.3 1164.3 648.9 1190.3 668C1209.7 679.7 1237.2 722.5 1244.5 746.4Q1246.1 752.3 1233.2 750.5C1201 744.3 1095.7 732.9 920.1 734.4V731.9C1018.6 715.3 1151.3 723.2 1220 733.6C1213.8 717.2 1197.7 689.8 1180.9 680.4C1149 663.4 1103.3 658.2 1004 653.5Z"/>
+ <path d="M1024.5 849.2C1074.5 860 1133.9 828.7 1172.1 858.4C1197.8 877.4 1207.6 912.4 1198.4 916.5L1129.7 919.3C1170 912.2 1206 919 1170 875C1145.6 844.8 1093 875.9 1024.5 849.2Z"/>
+ <path d="M856.5 929.7C995.8 929.7 1127.1 929 1236.2 925.4C1255.2 924 1275.8 914 1289.6 907.6C1264.1 949.9 1220.1 938.6 1128.5 937L856.5 931.9Z"/>
+</g>
+<path fill="url(#oro)" d="M1270.3 726.7Q1354 707.2 1360.5 743.5Q1364 772.8 1325.3 768L1313.6 749L1340.6 753.5Q1350 748.8 1339.3 739.4C1328 728 1299 746.7 1270.3 726.7Z"/>
+<path fill="url(#metal)" d="M1181.3 823.5C1219.2 817.5 1236.3 785.9 1278.1 793.6Q1316.2 799.6 1292.2 841.2C1270 872.8 1237.4 858.9 1195.2 854.4C1231.8 848.7 1265.4 860.1 1278.4 829.3C1291.8 800.5 1266.2 805.4 1240 821.2C1213.2 838.8 1203.5 831.2 1181.3 823.5Z"/>
+<text x="251" y="1065" textLength="1049" lengthAdjust="spacingAndGlyphs" font-family="Helvetica,Arial,sans-serif" font-size="65.5" font-weight="400" fill="url(#leyenda)">ACCESORIOS•ILUMINACION•SONIDO</text>
+</svg>
